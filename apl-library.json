@@ -1,20 +1,20 @@
 {
-  "name": "resfo",
-  "package": "resfo",
-  "version": "1.0.0",
-  "title": "مكتبة resfo — مكتبة resfo للغة APL للغة APL",
-  "description": "مكتبة resfo للغة APL. كلمات عربية للغة APL تلف حزمة resfo.",
-  "entry": "resfo_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "resfo"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "resfo"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-resfo"
+ "name": "resfo",
+ "package": "resfo",
+ "version": "1.0.0",
+ "title": "مكتبة resfo للغة APL",
+ "description": "مكتبة resfo للغة APL. كلمات عربية للغة APL تلف حزمة resfo.",
+ "entry": "resfo_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "resfo"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "resfo"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-resfo"
 }
